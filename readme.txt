@@ -4,7 +4,7 @@ Tags: affiliate, partner, woocommerce, referral, commission
 Requires at least: 6.2
 Tested up to: 6.6
 Requires PHP: 7.4
-Stable tag: 1.5.3
+Stable tag: 1.5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,9 @@ If both refer to the same affiliate, the source is recorded as `both` and the co
 Generate a payout batch from *Partner Program → Payouts*. Download the CSV, send funds via your preferred method (ACH, PayPal, Zelle, CashApp, Wise, check), then click "Mark paid" so commissions roll to status `paid`.
 
 == Changelog ==
+
+= 1.5.4 =
+* Fix: the plugin's View details → Changelog under Dashboard → Updates now shows release notes cleanly: a bullet that wraps over several lines stays one bullet instead of breaking at every line end, and GitHub's auto-generated "What's Changed" / "Full Changelog" footer is no longer appended to releases or shown there.
 
 = 1.5.3 =
 Native-everywhere pass (WordPress/WooCommerce patterns) + bug fixes. Behaviour is unchanged for partners; the differences are in the admin.
